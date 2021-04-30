@@ -1,5 +1,6 @@
 ***
-##### WEARBY PARKER
+##### WARBY PARKER CLONE
 ***
 
-##### WARBY PARKER CLONE
+# DESIGN DOCUMENTS
+ * [MVP LIST](https://github.com/jessicaUP/WearbyParker/wiki/MVP-LIST)
