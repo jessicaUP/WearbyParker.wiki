@@ -1,5 +1,5 @@
 ***
-##### [HOME](https://github.com/jessicaUP/WearbyParker/wiki)
+##### [WARBY PARKER](https://github.com/jessicaUP/WearbyParker/wiki)
 ***
 
 1. **HOSTING ON HEROKU**
