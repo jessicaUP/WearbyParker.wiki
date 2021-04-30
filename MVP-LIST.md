@@ -1,7 +1,6 @@
 ***
 ##### WEARBY PARKER
 ***
-# MVP LIST
 
 1. **HOSTING ON HEROKU**
 _(0.5 DAYS)_
