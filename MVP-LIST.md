@@ -1,6 +1,4 @@
-
 ***
-
 ##### WEARBY PARKER
 ***
 # MVP LIST
