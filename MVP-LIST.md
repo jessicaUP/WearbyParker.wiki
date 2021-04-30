@@ -1,5 +1,5 @@
 ***
-##### [WARBY PARKER](https://github.com/jessicaUP/WearbyParker/wiki)
+##### [WEARBY PARKER](https://github.com/jessicaUP/WearbyParker/wiki)
 ***
 
 1. **HOSTING ON HEROKU**
@@ -10,18 +10,21 @@ _(2 DAYS)_
 > * Sign In // Sign Up // Log Out: Users have access to all features on site without login, except for user favorites.
 > * Demo Login: Will provide demo login for ease of use.
 > * Error Messages: Specific error messages with detailed instructions.
+>> [PREVIEW](https://www.warbyparker.com/login?next=%2Faccount)
 
 3. **PRODUCTS**
 _(2 DAYS)_
 > * Products Index: After gender category selection, users can navigate to list of products.
 > * Color Selection: Users can select colorway and preview image directly on product list.
 > * Product Show: Users can access each individual eyewear product page.
+>> [PREVIEW](https://www.warbyparker.com/sunglasses/women?availability=hto)
 
 4. **SHOPPING CART**
 _(2 DAYS)_
 > * Add Items: Users can easily add items to cart.
 > * Step-by-step customization: After selecting a pair, user is guided through available options and features, before adding to cart.
 > * Delete item: Remove items with one click via cart.
+>> [PREVIEW](https://www.warbyparker.com/cart)
 
 5. **TRY ON AT HOME**
 _(2 DAYS)_
@@ -47,6 +50,7 @@ BONUS
 > * Search by Name: Directly search for eyewear by product name.
 > * Exit: Can close out search and resume where user left off.
 > * Location: Header and products index page.
+
 
 > **RECOMMENDATION QUIZ**
 > * Step-by-step: Guided question that narrow down to 5 pairs.
