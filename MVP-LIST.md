@@ -7,6 +7,7 @@ _(0.5 DAYS)_
 
 2. **AUTHENTICATION**
 _(2 DAYS)_
+> * Landing Page: Initial page guiding users to login/sign up process.
 > * Sign In // Sign Up // Log Out: Users have access to all features on site without login, except for user favorites.
 > * Demo Login: Will provide demo login for ease of use.
 > * Error Messages: Specific error messages with detailed instructions.
