@@ -17,6 +17,9 @@
 
 * HAS_MANY: addresses
 * HAS_ONE: cart
+* HAS_MANY: cart_items THROUGH: CART
+* HAS_MANY: tryon_items THROUGH: CART
+
 
 ### ADDRESSES
 | COLUMN NAME | DATA TYPE | DETAILS |
@@ -106,7 +109,7 @@
 | `frame_width` | STRING | not null |
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
-* LIMIT: 5/cart
+* LIMIT: 5/cart_id
 * BELONGS_TO: tryon_cart
 ##### CATEGORY OPTIONS
 * FRAME WIDTH - extra narrow, narrow, medium, wide, extra wide
