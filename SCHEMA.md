@@ -45,7 +45,7 @@
 | `id` | INTEGER | not null, primary key, unique |
 | `name` | STRING | not null, index |
 | `details` | TEXT | not null |
-| `price` | INTEGER | not null, index |
+| `price` | FLOAT | not null, index |
 | `gender` | STRING | not null, index |
 | `size` | STRING | not null |
 | `shape` | STRING | not null |
