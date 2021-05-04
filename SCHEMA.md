@@ -46,8 +46,11 @@
 | `details` | TEXT | not null |
 | `price` | FLOAT | not null, index |
 * HAS_AND_BELONGS_TO_MANY: carts
-* HAS_AND_BELONGS_TO_MANY: carts 
-* HAS_AND_BELONGS_TO_MANY: carts 
+* HAS_AND_BELONGS_TO_MANY: gender 
+* HAS_AND_BELONGS_TO_MANY: shape
+* HAS_AND_BELONGS_TO_MANY: color 
+* HAS_AND_BELONGS_TO_MANY: material 
+* HAS_AND_BELONGS_TO_MANY: nose_bridge 
 
 ## FILTER OPTIONS
 ### GENDER
@@ -149,7 +152,7 @@
 | `cart_id` | INTEGER | not null, unique, index |
 | `product_id` | INTEGER | not null, index |
 | `quantity` | INTEGER | not null |
-| `frame_width` | STRING | not null |
+| `frame_width_id` | INTEGER | not null |
 | `perscription_type` | STRING | not null | 
 | `lens_type` | STRING | not null |
 | `lens_material` | STRING | not null |
@@ -169,6 +172,7 @@
 | `id` | INTEGER | not null, primary key, unique |
 | `cart_id` | INTEGER | not null, unique, index |
 | `product_id` | INTEGER | not null, index |
+| `frame_width_id` | INTEGER | not null |
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 * LIMIT: 5/cart_id
