@@ -10,8 +10,6 @@
 | `email` | STRING | not null, unique, index |
 | `password_digest` | STRING | not null |
 | `session_token` | STRING | not null, unique, index |
-| `receive_emails` | BOOLEAN | default true |
-| `receive_texts` | BOOLEAN | default false
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 
@@ -44,26 +42,92 @@
 | ----------- | ----------- | ----------- |
 | `id` | INTEGER | not null, primary key, unique |
 | `name` | STRING | not null, index |
+| `color_name` | STRING | not null |
 | `details` | TEXT | not null |
 | `price` | FLOAT | not null, index |
-| `gender` | STRING | not null, index |
-| `size` | STRING | not null |
-| `shape` | STRING | not null |
-| `color_name` | STRING | not null |
-| `color_category` | STRING | not null |
-| `material` | STRING | not null |
-| `nose_bridge` | STRING | not null |
-| `created_at` | DATETIME | not null |
-| `updated_at` | DATETIME | not null |
+* HAS_AND_BELONGS_TO_MANY: carts
 * HAS_AND_BELONGS_TO_MANY: carts 
-##### CATEGORY OPTIONS
-* GENDER - men, women
-* SIZE - extra narrow, narrow, medium, wide, extra wide
-* SHAPE - rectangle, square, round, cat-eye, aviator
-* COLOR CATEGORY - black, tortoise, two-tone, crystal, grey, brown, silver, gold, blue , pink, green, red
-* MATERIAL - acetate, metal, mixed
-* NOSE BRIDGE - standard, low-bridge fit
+* HAS_AND_BELONGS_TO_MANY: carts 
 
+## FILTER OPTIONS
+### GENDER
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `gender` | STRING | not null |
+* GENDER - men, women
+##### GENDER // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `gender_id` | INTEGER | not null |
+
+
+### FRAME WIDTH
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `frame_width` | STRING | not null |
+* FRAME WIDTH - extra narrow, narrow, medium, wide, extra wide
+##### FRAME WIDTH // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `size_id` | INTEGER | not null |
+
+### SHAPE
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `shape` | STRING | not null |
+* SHAPE - rectangle, square, round, cat-eye, aviator
+##### SHAPE // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `shape_id` | INTEGER | not null |
+
+### COLOR
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `color` | STRING | not null |
+* COLOR CATEGORY - black, tortoise, two-tone, crystal, grey, brown, silver, gold, blue , pink, green, red
+##### COLOR // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `color_id` | INTEGER | not null |
+
+### MATERIAL
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `material` | STRING | not null |
+* MATERIAL - acetate, metal, mixed
+##### MATERIAL // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `material_id` | INTEGER | not null |
+
+## NOSE BRIDGE
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `nose` | STRING | not null |
+* NOSE BRIDGE - standard, low-bridge fit
+#### NOSE BRIDGE // PRODUCTS JOINS
+| COLUMN NAME | DATA TYPE | DETAILS |
+| ----------- | ----------- | ----------- |
+| `id` | INTEGER | not null, primary key, unique |
+| `product_id` | INTEGER | not null |
+| `nose_id` | INTEGER | not null |
 
 ***
 # CART
@@ -87,13 +151,12 @@
 | `quantity` | INTEGER | not null |
 | `frame_width` | STRING | not null |
 | `perscription_type` | STRING | not null | 
-| `lense_type` | STRING | not null |
+| `lens_type` | STRING | not null |
 | `lens_material` | STRING | not null |
 | `perscription_method` | STRING | not null | 
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 ##### CATEGORY OPTIONS
-* FRAME WIDTH - extra narrow, narrow, medium, wide, extra wide
 * PRESCRIPTION TYPE - single-vision, progressives, non-prescription, readers
 * LENS TYPE - classic, blue-light-filtering, light-responsive
 * LENS MATERIAL - polycarbonate, 1.67 high-index
@@ -106,10 +169,8 @@
 | `id` | INTEGER | not null, primary key, unique |
 | `cart_id` | INTEGER | not null, unique, index |
 | `product_id` | INTEGER | not null, index |
-| `frame_width` | STRING | not null |
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 * LIMIT: 5/cart_id
 * BELONGS_TO: tryon_cart
 ##### CATEGORY OPTIONS
-* FRAME WIDTH - extra narrow, narrow, medium, wide, extra wide
