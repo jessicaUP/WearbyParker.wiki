@@ -1,3 +1,9 @@
+***
+##### [WEARBY PARKER](https://github.com/jessicaUP/WearbyParker/wiki) || [WARBY PARKER](https://www.warbyparker.com/)
+***
+
+# SAMPLE STATE
+
 ```js
 {
    entities: {
@@ -125,7 +131,7 @@
             id: 2,
             color: "tortoise"
          }
-      }
+      },
 
       product_color: {
          1: {
@@ -163,7 +169,7 @@
             id: 2,
             nose_bridge: "low-bridge fit"
          }
-      }
+      },
 
       product_nose_bridge: {
          1: {
@@ -195,7 +201,7 @@
             prescription_method: "email",
             lens_type: "blue-light-filtering",
             lens_material: "polycarbonate",
-         }
+         },
          2: {
             id: 2,
             cart_id: 2,
@@ -206,8 +212,8 @@
             prescription_method: "call",
             lens_type: "light responsive",
             lens_material: "1.67 high-index"
-         }
-// this is the example of a try-on cart product
+         },
+         // this is the example of a try-on cart product
          3: {
             id: 3,
             cart_id: 2,
@@ -222,13 +228,13 @@
 
    session: {
       userId: 1,
-      cart_products: [1, 4]
+      cart_products: [1, 4],
       cart_tryon_products: [1, 3, 4, 3]
    },
 
    errors: {
-      sign_up: ["Email address must be valid.", "Last name is required."]
-      sign_in: ["Email address must be valid.", "The information you entered is incorrect. Try again or reset your password."]
+      sign_up: ["Email address must be valid.", "Last name is required."],
+      sign_in: ["Email address must be valid.", "The information you entered is incorrect. Try again or reset your password."],
       try_on: ["Your try on is now full!"]
    }
 
