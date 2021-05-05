@@ -153,10 +153,10 @@
 | `product_id` | INTEGER | not null, index |
 | `quantity` | INTEGER | not null |
 | `frame_width_id` | INTEGER | not null |
-| `perscription_type` | STRING | not null | 
+| `prescription_type` | STRING | not null | 
+| `prescription_method` | STRING | not null | 
 | `lens_type` | STRING | not null |
 | `lens_material` | STRING | not null |
-| `perscription_method` | STRING | not null | 
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 ##### CATEGORY OPTIONS
