@@ -6,20 +6,26 @@
 ## HTML
 * `GET /StaticPageController#root`
 
-##### API ENDPOINTS
+***
 
-## SESSION
+
+##### API ENDPOINTS
+## USERS
+#### SESSION
 * `POST /api/session`  =  Login user 
 * `DELETE /api/session`  =  Logout user 
 
-## USERS
-* `GET /api/users`  =  Returns the user's information 
+#### USERS INFORMATION
+* `GET /api/users`  =  Returns the user information 
+   * (filtered by data/params)* 
 * `POST /api/users`  =  Sign up user 
+* `PATCH /api/users/:id` = Updates user information
 
 > #### ADDRESSES
 > * `GET /api/addresses`  =  Returns the user's addresses 
 >   * (filtered by data/params)* 
-> * `POST /api/addresses/:id`  =  Creates new address 
+> * `POST /api/addresses`  =  Creates new address 
+> * `PATCH /api/addresses/:id` = Updates address
 > * `DELETE /api/addresses/:id`  =  Remove address 
 
 
@@ -27,7 +33,7 @@
 
 ## PRODUCTS
 * `GET /api/products/:id`  =  Returns selected product
-> (Note to Paloma-- They only ever show products based off gender, so am I good to leave off the `GET /api/products`? )
+> (Note to Paloma-- They only ever show products based off gender, so am I good to leave off the `GET /api/products`?)
 > #### GENDER
 > * `GET /api/gender/:id`  =  Returns product list of selected gender
 > #### FRAME WIDTH
@@ -44,13 +50,11 @@
 ***
 
 ## CART
+>    * (filtered by data/params)
 * `GET /api/cart`  =  Returns user's cart 
->    * (filtered by data/params)
-* `GET /api/cart/:id`  =  Returns selected product
 * `POST /api/cart` = Adds product to cart
->    * (filtered by data/params)
-* `PATCH /api/cart/:id` = Updates the product quantity
-* `DELETE /api/cart/:id` = Remove product
+* `PATCH /api/cart/:product_id` = Updates the product quantity
+* `DELETE /api/cart/:product_id` = Remove product
 
 
 
