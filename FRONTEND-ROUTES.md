@@ -50,9 +50,16 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
 * `/addresses/new`
     * `AddressCreate`
        * first_name
-       * first_name
-       * first_name
-* `/addresses/
+       * last_name
+       * street_address
+       * apt_suite
+       * company
+       * city
+       * state
+       * zip_code
+       * phone
+* `/addresses/:address_id`
+    * `AddressEdit` - same as above
 
 #### PRODUCTS
 * `/products`
