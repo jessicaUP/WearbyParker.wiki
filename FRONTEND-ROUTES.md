@@ -8,8 +8,8 @@
   * `App`
     * `Announcement`
     * `NavBar`
-      * Search (Bonus Feature)
-      * NavLinks
+      * `Search` (Bonus Feature)
+      * `NavLinks`
    * [MAIN COMPONENT]
    * `Footer`
 
@@ -25,10 +25,17 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
 
 #### USER
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
+      * email_address
+      * password
 * `/signup`
   * `SessionForm`
+      * first_last_name
+      * email_address
+      * password
 * `/account`
+   * profile
+   * addresses
 * `/addresses`
     * `AddressIndex`
 * `/addresses/:id`
