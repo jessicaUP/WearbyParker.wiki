@@ -7,9 +7,14 @@
 * `Root`
   * `App`
     * `Announcement`
-    * `NavBar`
+    * `TopNavBar`
       * `Search` (Bonus Feature)
-      * `NavLinks`
+      * Account
+      * Cart
+    * `NavBar`
+      * HomeTryOn 
+      * Eyeglasses
+      * Sunglasses
    * [MAIN COMPONENT]
    * `Footer`
 
@@ -19,7 +24,7 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
 
 ***
 
-### MAIN CONTENT
+### MAIN COMPONENT
 * ` / ` 
   * `SplashContent`
 
@@ -29,7 +34,7 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
       * email_address
       * password
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
       * first_last_name
       * email_address
       * password
@@ -37,15 +42,27 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
    * profile
    * addresses
 * `/addresses`
+    * add
     * `AddressIndex`
-* `/addresses/:id`
-    * `AddressShow`
+       * `AddressShow`
+       * edit
+       * delete
 * `/addresses/new`
     * `AddressCreate`
+       * first_name
+       * first_name
+       * first_name
+* `/addresses/
 
 #### PRODUCTS
 * `/products`
+  * `TryonToggle`
   * `ProductsIndex`
+      * `TryonFeatures` (if the Tryon is activated)
+         * Add
+         * Message that it was added
+      * name
+      * `colorOptions`
 * `/products/:id`
    * `ProductDetail`
       * name
@@ -65,3 +82,8 @@ Routes defined below will determine the MAIN COMPONENT. All pages/information ca
 ### MODALS
 * productSelection - After add to cart, pops up for additional choices (while on `/products`)
 * search 
+   * `SearchBar`
+   * `ResultsIndex`
+      * name
+      * colorName
+
