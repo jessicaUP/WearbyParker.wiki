@@ -33,19 +33,12 @@
 
 ## PRODUCTS
 * `GET /api/products/:id`  =  Returns selected product
-> (Note to Paloma-- They only ever show products based off gender, so am I good to leave off the `GET /api/products`?)
-> #### GENDER
-> * `GET /api/gender/:id`  =  Returns product list of selected gender
-> #### FRAME WIDTH
-> * `GET /api/frameWidth/:id`  =  Returns product list of selected frame width
-> #### SHAPE
-> * `GET /api/shape/:id`  =  Returns product list of selected shape
-> #### COLOR
-> * `GET /api/color/:id`  =  Returns product list of selected color
-> #### MATERIAL
-> * `GET /api/material/:id`  =  Returns product list of selected material
-> #### NOSE BRIDGE
-> * `GET /api/noseBridge/:id`  =  Returns product list of selected nose bridge
+
+* `GET /api/gender/:id`  =  Returns gender's product list. 
+     - Only one gender is requested at a time
+     - additional filtering handled by query string
+           - size, shape, color, material, nose_bridge
+
 
 ***
 
