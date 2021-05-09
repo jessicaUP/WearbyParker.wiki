@@ -41,12 +41,13 @@
 | COLUMN NAME | DATA TYPE | DETAILS |
 | ----------- | ----------- | ----------- |
 | `id` | INTEGER | not null, primary key, unique |
+| `gender_id` | INTEGER | not null |
 | `name` | STRING | not null, index |
 | `color_name` | STRING | not null |
 | `details` | TEXT | not null |
 | `price` | FLOAT | not null, index |
+* BELONGS_TO: gender
 * HAS_AND_BELONGS_TO_MANY: carts
-* HAS_AND_BELONGS_TO_MANY: gender 
 * HAS_AND_BELONGS_TO_MANY: shape
 * HAS_AND_BELONGS_TO_MANY: color 
 * HAS_AND_BELONGS_TO_MANY: material 
@@ -59,12 +60,7 @@
 | `id` | INTEGER | not null, primary key, unique |
 | `gender` | STRING | not null |
 * GENDER - men, women
-##### GENDER // PRODUCTS JOINS
-| COLUMN NAME | DATA TYPE | DETAILS |
-| ----------- | ----------- | ----------- |
-| `id` | INTEGER | not null, primary key, unique |
-| `product_id` | INTEGER | not null |
-| `gender_id` | INTEGER | not null |
+* HAS_MANY: products
 
 
 ### FRAME WIDTH
@@ -145,7 +141,7 @@
 * HAS_MANY: products
 * HAS_MANY: tryon_products
 
-#### PRODUCT // CART JOINS
+#### PRODUCT
 | COLUMN NAME | DATA TYPE | DETAILS |
 | ----------- | ----------- | ----------- |
 | `id` | INTEGER | not null, primary key, unique |
@@ -165,8 +161,9 @@
 * LENS MATERIAL - polycarbonate, 1.67 high-index
 * PRESCRIPTION METHOD - upload, email, doctor
 
+BELONGS_TO: cart
 
-#### PRODUCT (TRY-ON) // CART JOINS
+#### PRODUCT (TRY-ON)
 | COLUMN NAME | DATA TYPE | DETAILS |
 | ----------- | ----------- | ----------- |
 | `id` | INTEGER | not null, primary key, unique |
@@ -176,5 +173,4 @@
 | `created_at` | DATETIME | not null |
 | `updated_at` | DATETIME | not null |
 * LIMIT: 5/cart_id
-* BELONGS_TO: tryon_cart
-##### CATEGORY OPTIONS
+* BELONGS_TO: cart
