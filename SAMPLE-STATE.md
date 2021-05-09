@@ -7,17 +7,12 @@
 ```js
 {
    entities: {
-      users: {
+      current_user: {
          1: {
             id: 1,
             first_last_name: "Jessica Uphoff",
             email: "jess@uphoff.com"
          },
-         2: {
-            id: 2,
-            first_last_name: "Nick Missel",
-            email: "nick@missel.com"
-         }
       },
 
       addresses: {
@@ -50,6 +45,7 @@
       products: {
          1: {
             id: 1,
+            gender_id: 2
             name: "Butler",
             color_name: "Teal Tortoise",
             details: "Butler is a studious shape that would look right at home in a private library",
@@ -57,6 +53,7 @@
          },
          2: {
             id: 2,
+            gender_id: 2
             name: "Percey",
             color_name: "Striped Sassafras",
             details: "Percey, one of our tried-and-true classics, gets slightly revamped with Low Bridge Fit construction.",
@@ -75,13 +72,6 @@
          }
       },
 
-      product_gender: {
-         1: {
-            id: 1,
-            product_id: 1,
-            gender_id: 1
-         }
-      },
 
 
       frame_width: {
@@ -183,10 +173,6 @@
          1: {
             id: 1,
             user_id: 1
-         },
-         2: {
-            id: 2,
-            user_id: 2
          }
       },
 
