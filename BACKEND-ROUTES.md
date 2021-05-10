@@ -23,7 +23,6 @@
 
 > #### ADDRESSES
 > * `GET /api/addresses`  =  Returns the user's addresses 
->   * (filtered by data/params)* 
 > * `POST /api/addresses`  =  Creates new address 
 > * `PATCH /api/addresses/:id` = Updates address
 > * `DELETE /api/addresses/:id`  =  Remove address 
