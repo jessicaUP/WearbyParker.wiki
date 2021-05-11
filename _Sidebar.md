@@ -1,0 +1,7 @@
+- [ ] HEROKU
+- [ ] AUTHENTICATION
+- [ ] PRODUCTS
+- [ ] CART
+- [ ] TRY-ON
+- [ ] CATEGORY-FILTER
+
