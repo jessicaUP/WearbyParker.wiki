@@ -45,7 +45,7 @@
       products: {
          1: {
             id: 1,
-            gender_id: 2
+            gender_id: 2,
             name: "Butler",
             color_name: "Teal Tortoise",
             details: "Butler is a studious shape that would look right at home in a private library",
@@ -53,7 +53,7 @@
          },
          2: {
             id: 2,
-            gender_id: 2
+            gender_id: 2,
             name: "Percey",
             color_name: "Striped Sassafras",
             details: "Percey, one of our tried-and-true classics, gets slightly revamped with Low Bridge Fit construction.",
