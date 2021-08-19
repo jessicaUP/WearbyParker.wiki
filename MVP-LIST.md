@@ -40,18 +40,18 @@ _(1 DAYS)_
 > * Categories: Provides multiple filtering options (color, shape, etc..)
 > * Reset: Remove all filters and return to full index.
 
-7. **READ ME**
-_(0.5 DAYS)_
-
-***
-
-BONUS
-> **SEARCH**
+7. **SEARCH**
 > * Pop-up: Button to open, product populate directly on pop-up.
 > * Search by Name: Directly search for eyewear by product name.
 > * Exit: Can close out search and resume where user left off.
 > * Location: Header and products index page.
 
+8. **READ ME**
+_(0.5 DAYS)_
+
+***
+
+BONUS
 
 > **RECOMMENDATION QUIZ**
 > * Step-by-step: Guided question that narrow down to 5 pairs.
